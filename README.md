@@ -1,6 +1,9 @@
 # Rust To-Do List
 
 [![Rust](https://img.shields.io/badge/rust-1.70.0-orange.svg)](https://www.rust-lang.org/)
+[![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+[![Crates.io](https://img.shields.io/badge/crates.io-console-orange.svg)](https://crates.io/crates/console)
+[![Crates.io](https://img.shields.io/badge/crates.io-dialoguer-orange.svg)](https://crates.io/crates/dialoguer)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Un gestor de tareas de línea de comandos simple y eficiente desarrollado en Rust.
@@ -9,6 +12,7 @@ Un gestor de tareas de línea de comandos simple y eficiente desarrollado en Rus
 
 - [Resumen](#resumen)
 - [Características Principales](#características-principales)
+- [Base de Datos](#base-de-datos)
 - [Pila Tecnológica](#pila-tecnológica)
 - [Requisitos Previos](#requisitos-previos)
 - [Instalación](#instalación)
@@ -20,7 +24,7 @@ Un gestor de tareas de línea de comandos simple y eficiente desarrollado en Rus
 
 ## Resumen
 
-**Rust To-Do List** es una aplicación de consola para gestionar una lista de tareas pendientes. Permite a los usuarios agregar, listar, marcar como completadas, y eliminar tareas directamente desde la terminal. La aplicación utiliza una base de datos SQLite para persistir los datos, que se almacena en el directorio home del usuario.
+**Rust To-Do List** es una aplicación de consola para gestionar una lista de tareas pendientes. Permite a los usuarios agregar, listar, marcar como completadas, y eliminar tareas directamente desde la terminal. La aplicación utiliza una base de datos **SQLite** para persistir los datos, que se almacena en el directorio home del usuario.
 
 Los objetivos clave del proyecto son:
 - **Eficiencia:** Ser una herramienta rápida y con bajo consumo de recursos.
@@ -36,6 +40,14 @@ Los objetivos clave del proyecto son:
 - **Reiniciar lista:** Elimina todas las tareas existentes.
 - **Ordenar tareas:** Muestra las tareas ordenadas por su estado.
 - **Persistencia:** Las tareas se guardan en una base de datos SQLite.
+
+## Base de Datos
+
+Este proyecto utiliza **SQLite** como motor de base de datos para garantizar la portabilidad y la facilidad de uso. La base de datos se crea automáticamente en un archivo llamado `todo.sqlite` dentro de la carpeta `todo_db/` en el directorio *home* del usuario.
+
+- **Motor:** SQLite
+- **Librería Rust:** `rusqlite`
+- **Ubicación:** `~/todo_db/todo.sqlite`
 
 ## Pila Tecnológica
 
@@ -131,4 +143,4 @@ Este proyecto está bajo la Licencia MIT. Consulta el archivo `LICENSE` para má
 
 ## Pie del Documento
 
-_Última actualización: 17 de Octubre de 2025_
+_Última actualización: 17 de Octubre de 2025
